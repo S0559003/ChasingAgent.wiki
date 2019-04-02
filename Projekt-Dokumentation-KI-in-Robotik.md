@@ -83,10 +83,6 @@ INFO:mlagents.trainers:{'--curriculum': 'None',
  '<trainer-config-path>': 'config\\trainer_config.yaml'}
 INFO:mlagents.envs:Start training by pressing the Play button in the Unity Editor.
 ```
-    
-### Mögliche Erweiterung/ Verbesserung
-
----
 
 
 
