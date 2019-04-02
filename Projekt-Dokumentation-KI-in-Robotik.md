@@ -1,26 +1,22 @@
-* Modul: Spezielle Anwendungen der Informatik - KI in der Robotik / Wintersemester 18/19
-* Student: Ali Bektas - S0559003
-* Betreuer: Patrick Baumann
-
----
-
 ### Projektbeschreibung
 
-[Code Dokumenttion mit Doxygen](https://github.com/S0559003/ChasingAgent/blob/master/docs/html/index.html )
+Chasing Game ist ein kleines Spiel umgesetzt mit Unity ML Agents Toolkit, in dem zwei Agenten auf einem Spielfeld 
+
+
+[Code Dokumentation (Doxygen)](https://github.com/S0559003/ChasingAgent/blob/master/docs/html/index.html )
 
 ---
 
-### Ähnliche Projekte und Quellen
+### Ähnliche Projekte
 
 ---
-Folgende Quellen wurden als Hilfe zur Idenfindung und als Tutorials verwendet:
+Folgende Quellen wurden zur Hilfe als Tutorial verwendet, bzw. haben bei der Ideenfindung geholfen:
 
 [Chasing Game](https://www.youtube.com/watch?v=Je-60mOz6O4)
 
 [Unity ML-Agents Tutorial | AI Truffle Pigs!](http://www.immersivelimit.com/tutorials/machine-learning-pig-agents-unity)
 
 [Offizielle Projekt Dokumentation von Unity](https://github.com/Unity-Technologies/ml-agents/tree/master/docs)
-
 
 ### Systembild
 
@@ -29,7 +25,6 @@ Folgende Quellen wurden als Hilfe zur Idenfindung und als Tutorials verwendet:
 ![Abbildung Systembild Chasing Game](https://github.com/S0559003/ChasingAgent/tree/master/docs/images/Systembild.png "Systembild Chasing Game")
 
 ### Verwendete Tools und Technologien
-
 
   Python / Tensor Flow / Anaconda
   
