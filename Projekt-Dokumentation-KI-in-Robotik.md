@@ -22,7 +22,7 @@ Folgende Quellen wurden zur Hilfe als Tutorial verwendet, bzw. haben bei der Ide
 
 ---
 
-![Abbildung Systembild Chasing Game](https://github.com/S0559003/ChasingAgent/tree/master/docs/images/Systembild.png "Systembild Chasing Game")
+![Abbildung Systembild Chasing Game](https://github.com/S0559003/ChasingAgent/blob/master/docs/images/Systembild.png "Systembild Chasing Game")
 
 ### Verwendete Tools und Technologien
 
@@ -30,7 +30,7 @@ Folgende Quellen wurden zur Hilfe als Tutorial verwendet, bzw. haben bei der Ide
   
   - Verwendete Funktion: PPO
     
-    ![Abbildung PPO](https://github.com/S0559003/ChasingAgent/tree/master/docs/images/PPO.png "Abbildung PPO")
+    ![Abbildung PPO](https://github.com/S0559003/ChasingAgent/blob/master/docs/images/PPO.png "Abbildung PPO")
     
   - Hyperparameter
   - Tensor Board
