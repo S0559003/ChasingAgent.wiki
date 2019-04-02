@@ -24,47 +24,16 @@ Folgende Quellen wurden zur Hilfe als Tutorial verwendet, bzw. haben bei der Ide
 
 ![Abbildung Systembild Chasing Game](https://github.com/S0559003/ChasingAgent/blob/master/docs/images/Systembild.png "Systembild Chasing Game")
 
-### Verwendete Tools und Technologien
+### Installation
 
-  Python / Tensor Flow / Anaconda
-    
-  - Hyperparameter
-  - Tensor Board
-  
-  Unity / C#
+For Mac and Linux:
+https://github.com/Unity-Technologies/ml-agents/blob/master/docs/Installation.md
 
-- Brain / Training Area / Academy
-    - Player Brain / Learning Brain (Heuristic Brain wäre auch möglich gewesen) 
-- TensorSharpPlugin
+'This Project had only been tested on Windows Environment.'
 
+For Windows:
 
-### Setup in Unity
-
----
-
-* Brains
-
-    * Vector Observaion Space:
-    ...
-    * Vector Action Space:
-        - Space Type: Continuous
-    
-* Agents
-
-    * Initialize
-    * Reset
-    * Done
-
-* Academy
-
-* Area
-
-### Setup in TensorFlow
-
----
-
-* trainer_config.yaml
-.
+https://github.com/Unity-Technologies/ml-agents/blob/master/docs/Installation-Windows.md
 
 ### Ausführung
 
