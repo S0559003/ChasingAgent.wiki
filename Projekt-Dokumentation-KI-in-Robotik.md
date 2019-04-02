@@ -26,11 +26,11 @@ Folgende Quellen wurden zur Hilfe als Tutorial verwendet, bzw. haben bei der Ide
 
 ### Installation
 
-For Mac and Linux:
+Auf Mac und Linux Umgebungen:
 
 https://github.com/Unity-Technologies/ml-agents/blob/master/docs/Installation.md
 
-'This Project had only been tested on Windows Environment.'
+``Dieses Projekt wurde nur auf Windows getestet!``
 
 For Windows:
 
