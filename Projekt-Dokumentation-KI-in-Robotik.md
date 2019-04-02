@@ -27,10 +27,6 @@ Folgende Quellen wurden zur Hilfe als Tutorial verwendet, bzw. haben bei der Ide
 ### Verwendete Tools und Technologien
 
   Python / Tensor Flow / Anaconda
-  
-  - Verwendete Funktion: PPO
-    
-    ![Abbildung PPO](https://github.com/S0559003/ChasingAgent/blob/master/docs/images/PPO.png "Abbildung PPO")
     
   - Hyperparameter
   - Tensor Board
