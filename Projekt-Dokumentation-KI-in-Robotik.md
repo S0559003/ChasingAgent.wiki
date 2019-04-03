@@ -1,7 +1,10 @@
 ### Projektbeschreibung
 
-Chasing Game ist ein kleines Spiel umgesetzt mit Unity ML Agents Toolkit, in dem zwei Agenten auf einem Spielfeld 
+Chasing Game ein einfaches 3D Spiel, in dem zwei Charaktere sich in einem geschlossenen Raum bewegen können. 
+Es gibt einen Fänger und eine Beute. Diese Charaktere sind besitzen ein mit Hilfe von Unity ML Agents und dem Tensorflow 
+Framework erstelltes Model und sollen folgende Aufgaben erfüllen: 
 
+Der Fänger soll versuchen die Beute zu fangen und die Beute soll so lange wie möglich versuchen nicht gefangen zu werden.
 
 [Code Dokumentation (Doxygen)](https://github.com/S0559003/ChasingAgent/blob/master/docs/html/index.html )
 
